@@ -1,0 +1,17 @@
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+ & \multicolumn{2}{c|}{$L=2$} & \multicolumn{2}{c|}{$L=9$} & \multicolumn{2}{c|}{$L=99$} \\
+policy & mean profit & in $\Omega$ & mean profit & in $\Omega$ & mean profit & in $\Omega$ \\
+\hline
+finite differences & $70.0 \pm 0.3$ & 100.0\% & -- & -- & -- & -- \\
+DGM, $L^2$ loss & $70.0 \pm 0.3$ & 100.0\% & $529.5 \pm 1.1$ & 100.0\% & $7096.7 \pm 9.1$ & 100.0\% \\
+DGM, $L^\infty$ loss & $70.0 \pm 0.3$ & 100.0\% & $529.5 \pm 1.1$ & 100.0\% & $7068.4 \pm 9.2$ & 100.0\% \\
+decoupled (1D HJB) & $68.1 \pm 0.3$ & 100.0\% & $505.2 \pm 1.0$ & 100.0\% & $6645.7 \pm 8.1$ & 100.0\% \\
+threshold & $66.3 \pm 0.3$ & 100.0\% & $500.8 \pm 1.1$ & 100.0\% & $6584.8 \pm 8.5$ & 100.0\% \\
+myopic & $55.5 \pm 0.3$ & 100.0\% & $425.6 \pm 1.1$ & 100.0\% & $5221.4 \pm 8.1$ & 100.0\% \\
+constant effort & $48.3 \pm 0.2$ & 100.0\% & $375.8 \pm 1.0$ & 100.0\% & $5029.8 \pm 7.6$ & 100.0\% \\
+maximal effort & $-0.8 \pm 0.5$ & 98.5\% & $101.4 \pm 1.8$ & 99.7\% & $-785.9 \pm 16.1$ & 99.9\% \\
+\hline
+value $f(\mathbf y_0,0)$ & 69.7 &  & 526.5 &  & 7122.9 &  \\
+\hline
+\end{tabular}
